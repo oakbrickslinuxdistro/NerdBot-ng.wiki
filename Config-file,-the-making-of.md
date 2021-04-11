@@ -3,7 +3,4 @@
 
 1. Make a new file called "config.json" at the same folder where "main.js" is stored 
 ### The syntax should be
-{
-    "token": "BOT_TOKEN",
-    "prefix": "Choose a prefix like: nerd! or n! check the wiki for more info",
-}
+![Syntax for config.json](https://cdn.discordapp.com/attachments/830671094624681985/830671109543690250/unknown.png)
